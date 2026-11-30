@@ -1,0 +1,951 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Locação de máquinas de café para empresas e eventos em São Paulo | Máquinas Café</title>
+<meta name="description" content="Locação de máquinas de café para empresas e eventos em São Paulo e Grande São Paulo. Atendimento técnico em 24 horas, máquina backup e fornecimento de insumos. Peça seu orçamento pelo WhatsApp.">
+<!-- Prévia: tirar o noindex quando a página for para o domínio novo. -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Máquinas Café">
+<meta property="og:title" content="Locação de máquinas de café para empresas e eventos | Máquinas Café">
+<meta property="og:description" content="Atendimento em São Paulo e Grande São Paulo. Técnico em 24 horas, máquina backup e fornecimento de insumos.">
+<meta property="og:image" content="img/compartilhar.jpg">
+<meta name="theme-color" content="#0e0a09">
+<link rel="icon" type="image/png" sizes="48x48" href="img/icone-48.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fontes/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>
+/* Medição. O consentimento começa negado (Consent Mode v2) e só muda quando a pessoa aceita os cookies.
+   Na publicação, preencher GTM_ID com o contêiner da página nova. Com GTM_ID vazio, nada do Google é carregado. */
+window.GTM_ID = '';
+window.dataLayer = window.dataLayer || [];
+function gtag(){ dataLayer.push(arguments); }
+gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+try {
+  if (localStorage.getItem('mc_cookies') === 'aceito') gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+} catch (e) {}
+/* Origem da visita: UTM e identificadores de clique do Google Ads ficam guardados na sessão e seguem em todos os eventos. */
+(function () {
+  var chaves = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id', 'gclid', 'gbraid', 'wbraid'];
+  var q = new URLSearchParams(location.search), achou = {}, tem = false;
+  chaves.forEach(function (k) { var v = q.get(k); if (v) { achou[k] = v.slice(0, 200); tem = true; } });
+  var origem = {};
+  try {
+    if (tem) sessionStorage.setItem('mc_origem', JSON.stringify(achou));
+    origem = JSON.parse(sessionStorage.getItem('mc_origem') || '{}');
+  } catch (e) { origem = achou; }
+  window.mcOrigem = origem;
+  dataLayer.push(Object.assign({ event: 'origem_visita', pagina: 'lp_maquinas_cafe_v1' }, origem));
+})();
+if (window.GTM_ID) {
+  (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s); j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', window.GTM_ID);
+}
+</script>
+
+<style>
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(fontes/figtree-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(fontes/figtree-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --preto:#0e0a09; --preto-2:#1a1311; --preto-3:#2a201c;
+  --vermelho:#d71920; --vermelho-2:#b3131a; --vermelho-claro:#ff5a5f;
+  --caramelo:#c39868; --marrom:#5a3826;
+  --creme:#f6f0e8; --creme-2:#ede3d6; --branco:#fff;
+  --texto:#1d1714; --texto-2:#5d534d; --linha:#e3d8cb;
+  --sobre-escuro:#d9cfc8; --sobre-escuro-2:#a99d95;
+  --wa:#25d366;
+  --raio:18px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.0625rem;line-height:1.55;color:var(--texto);background:var(--branco);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(1.85rem,4.4vw,2.7rem);text-wrap:balance}
+h3{font-size:1.25rem;line-height:1.2;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--caramelo);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:min(100% - 2.5rem,74rem);margin-inline:auto}
+.secao{padding-block:3.5rem;scroll-margin-top:0}
+.secao--creme{background:var(--creme)}
+.secao--escuro{background:var(--preto);color:var(--branco)}
+.selo{display:inline-block;margin-bottom:.7rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--vermelho)}
+.secao--escuro .selo{color:var(--vermelho-claro)}
+.intro{margin-top:.8rem;max-width:44rem;font-size:1.1rem;color:var(--texto-2)}
+.secao--escuro .intro{color:var(--sobre-escuro)}
+.cabeca{margin-bottom:2rem}
+.icone{width:1.25em;height:1.25em;flex:none;fill:currentColor}
+.icone-traco{width:1.5rem;height:1.5rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* botões */
+.acao{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.3rem;padding:.85rem 1.45rem;border:0;border-radius:999px;background:var(--vermelho);color:var(--branco);font:inherit;font-weight:750;font-size:1.04rem;line-height:1.2;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 8px 22px -10px rgba(215,25,32,.75);transition:background-color .15s,transform .15s}
+.acao:hover{background:var(--vermelho-2)}
+.acao:active{transform:translateY(1px)}
+.acao .icone{width:1.35em;height:1.35em}
+.acao--claro{background:var(--branco);color:var(--vermelho);box-shadow:0 8px 22px -12px rgba(0,0,0,.5)}
+.acao--claro:hover{background:#fff1f1}
+.acao--contorno{background:transparent;color:var(--branco);border:2px solid rgba(255,255,255,.75);box-shadow:none}
+.acao--contorno:hover{background:rgba(255,255,255,.12)}
+.acao--escura{background:var(--preto);box-shadow:none}
+.acao--escura:hover{background:var(--preto-3)}
+.link-wa{display:inline-flex;align-items:center;gap:.45rem;font-weight:750;color:var(--vermelho);text-decoration:none}
+.link-wa:hover{text-decoration:underline;text-underline-offset:.2em}
+.estrelas{color:#fbbc04;letter-spacing:.06em}
+
+/* abertura */
+.abertura{position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--preto);color:var(--branco);overflow:hidden}
+.abertura::before{content:"";position:absolute;inset:auto -20% -30% -20%;height:70%;background:radial-gradient(closest-side,rgba(160,20,26,.45),transparent);pointer-events:none}
+.topo{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.85rem}
+.topo__marca img{width:auto;height:46px}
+.topo .topo__acao{min-height:2.6rem;padding:.5rem 1rem;font-size:.95rem;box-shadow:none}
+.abertura__grade{position:relative;z-index:1;flex:1;display:flex;flex-direction:column}
+.abertura__texto{padding-top:.4rem}
+.local{display:inline-flex;align-items:center;gap:.45rem;padding:.32rem .75rem .32rem .55rem;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(255,255,255,.06);font-size:.9rem;font-weight:650;line-height:1.25;color:var(--branco)}
+.local .icone{color:var(--vermelho-claro);width:1.1em;height:1.1em}
+.abertura h1{margin-top:.85rem;font-size:clamp(2.05rem,7.4vw,3.55rem);max-width:15ch;text-wrap:balance}
+.abertura h1 em{font-style:normal;color:var(--vermelho-claro)}
+.abertura__sub{margin-top:.75rem;max-width:34rem;font-size:1.02rem;line-height:1.5;color:var(--sobre-escuro)}
+.vantagens{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .9rem;margin-top:1rem;max-width:34rem}
+.vantagens li{display:flex;align-items:flex-start;gap:.45rem;font-size:.93rem;font-weight:650;line-height:1.3}
+.vantagens .icone{margin-top:.08em;color:var(--vermelho-claro);width:1.05em;height:1.05em}
+.abertura__texto .acao{margin-top:1.2rem;width:100%}
+.nota{display:flex;align-items:center;justify-content:center;gap:.5rem;margin-top:.8rem;font-size:.95rem;color:var(--sobre-escuro)}
+.nota strong{color:var(--branco)}
+.abertura__foto{position:relative;flex:1;min-height:150px;margin:.9rem -1.25rem 0}
+.abertura__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 30%);mask-image:linear-gradient(to bottom,transparent 0,#000 30%)}
+@media (max-height:700px) and (max-width:899px){.abertura__sub{display:none}}
+@media (min-width:520px) and (max-width:899px){.abertura__texto .acao{width:auto}.nota{justify-content:flex-start}}
+@media (max-width:899px){.acao{padding-inline:1.1rem;font-size:.98rem;gap:.5rem}}
+@media (max-width:379px){.acao{padding-inline:.9rem;font-size:.92rem;gap:.45rem}.acao .icone{width:1.25em;height:1.25em}}
+@media (max-width:429px){.local__em{display:none}}
+@media (min-width:900px){
+  .topo{padding-block:1.2rem}
+  .topo__marca img{height:58px}
+  .abertura__grade{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:1.5rem;padding-bottom:2.5rem}
+  .abertura__texto{padding-top:0}
+  .abertura__sub{font-size:1.12rem}
+  .vantagens{gap:.7rem 1.2rem;margin-top:1.3rem}
+  .vantagens li{font-size:1rem}
+  .abertura__texto .acao{width:auto;margin-top:1.5rem;padding-inline:1.7rem;font-size:1.08rem}
+  .nota{justify-content:flex-start}
+  .abertura__foto{flex:none;min-height:0;margin:0 -2vw 0 0}
+  .abertura__foto img{position:static;height:auto;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 18%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 16%),linear-gradient(to bottom,transparent 0,#000 18%);mask-composite:intersect}
+}
+@media (min-width:900px) and (max-height:700px){.abertura__grade{padding-bottom:.9rem}.abertura h1{font-size:clamp(2.2rem,5.6vh + 1rem,3.2rem)}.abertura__sub{margin-top:.6rem;font-size:1.02rem}.vantagens{margin-top:1rem}.abertura__texto .acao{margin-top:1.15rem}}
+
+/* modalidades */
+.modalidades{display:grid;gap:1.25rem}
+.modo{display:grid;grid-template-rows:auto 1fr auto;overflow:hidden;border-radius:var(--raio);background:var(--branco);box-shadow:0 1px 0 var(--linha),0 18px 40px -28px rgba(60,30,15,.45)}
+.modo__foto{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--preto-2)}
+.modo__foto img{width:100%;height:100%;object-fit:cover}
+.modo__tag{position:absolute;left:1rem;top:1rem;padding:.3rem .7rem;border-radius:999px;background:var(--preto);color:var(--branco);font-size:.8rem;font-weight:750;letter-spacing:.04em;text-transform:uppercase}
+.modo--evento .modo__tag{background:var(--vermelho)}
+.modo__corpo{padding:1.3rem 1.3rem 1.2rem}
+.modo__corpo > p{margin-top:.5rem;color:var(--texto-2)}
+.modo__lista{display:grid;gap:.4rem;margin-top:.9rem}
+.modo__lista li{display:flex;gap:.5rem;align-items:flex-start;font-weight:600;line-height:1.35}
+.modo__lista .icone{margin-top:.1em;color:var(--vermelho);width:1.05em;height:1.05em}
+.modo__rotulo{margin-top:.9rem;font-weight:750}
+.modo__rotulo + .modo__lista{margin-top:.45rem}
+.modo__extra{margin-top:.9rem;font-size:.95rem;color:var(--texto-2)}
+.modo > .acao{margin:0 1.3rem 1.4rem}
+@media (min-width:900px){
+  .modalidades{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .modo{grid-template-rows:1fr auto;grid-template-columns:30% 1fr;grid-template-areas:"foto corpo" "foto acao"}
+  .modo__foto{grid-area:foto;aspect-ratio:auto}
+  .modo__tag{left:.75rem;top:.75rem;font-size:.72rem}
+  .modo__corpo{grid-area:corpo;padding:1.2rem 1.35rem .9rem}
+  .modo h3{font-size:1.18rem}
+  .modo__corpo > p{font-size:.97rem;line-height:1.45}
+  .modo__lista{gap:.28rem;margin-top:.7rem}
+  .modo__lista li{font-size:.97rem}
+  .modo__rotulo{margin-top:.6rem}
+  .modo__extra{margin-top:.65rem;font-size:.92rem}
+  .modo > .acao{grid-area:acao;justify-self:start;margin:0 1.35rem 1.3rem;min-height:2.9rem;padding:.6rem 1.15rem;font-size:.95rem}
+}
+
+/* máquinas: abas com um modelo por vez; todos os painéis ocupam a mesma célula, então a altura não muda */
+.vitrine{display:grid;gap:1.1rem}
+.abas{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.abas button{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;min-height:3.6rem;padding:.6rem .85rem;border:1.5px solid var(--linha);border-radius:12px;background:var(--branco);color:var(--texto);font:inherit;font-weight:800;font-size:1.05rem;line-height:1.15;text-align:left;cursor:pointer;transition:border-color .15s,background-color .15s}
+.abas button small{font-size:.8rem;font-weight:600;color:var(--texto-2)}
+.abas button:hover{border-color:var(--caramelo)}
+.abas button[aria-selected="true"]{border-color:var(--preto);background:var(--preto);color:var(--branco)}
+.abas button[aria-selected="true"] small{color:var(--sobre-escuro)}
+.ajuda{font-size:.97rem;line-height:1.5;color:var(--texto-2)}
+.ajuda strong{color:var(--texto)}
+.ajuda .link-wa{margin-top:.35rem}
+.paineis{display:grid}
+.painel{grid-area:1/1;display:grid;grid-template-columns:7.5rem 1fr;grid-template-areas:"foto topo" "lista lista" "acao acao";gap:.9rem 1rem;align-content:start;padding:1rem;border-radius:var(--raio);background:var(--creme)}
+.painel.inativo{visibility:hidden}
+.painel__foto{grid-area:foto;align-self:start;aspect-ratio:5/8;overflow:hidden;border-radius:12px;background:#3a1715}
+.painel__foto img{width:100%;height:100%;object-fit:cover}
+.painel__topo{grid-area:topo}
+.painel h3{font-size:1.45rem}
+.painel__tipo{margin-top:.25rem;font-size:.8rem;font-weight:750;letter-spacing:.05em;text-transform:uppercase;color:var(--vermelho)}
+.painel__texto{margin-top:.5rem;font-size:.98rem;line-height:1.45;color:var(--texto-2)}
+.painel__lista{grid-area:lista;display:grid;gap:.4rem}
+.painel__lista li{position:relative;padding-left:1.1rem;line-height:1.4}
+.painel__lista li::before{content:"";position:absolute;left:0;top:.5em;width:.5rem;height:.5rem;border-radius:50%;background:var(--vermelho)}
+.painel__acao{grid-area:acao;width:100%}
+.vitrine__lado{display:contents}
+.ajuda{display:block;order:3}
+@media (min-width:900px){
+  .vitrine{grid-template-columns:17rem 1fr;gap:1.5rem;align-items:start}
+  .vitrine__lado{display:flex;flex-direction:column;gap:1.2rem}
+  .abas{grid-template-columns:1fr;gap:.55rem}
+  .abas button{min-height:3.4rem;padding:.5rem 1rem}
+  .painel{grid-template-columns:12.75rem 1fr;grid-template-rows:auto auto 1fr;grid-template-areas:"foto topo" "foto lista" "foto acao";gap:.9rem 1.8rem;padding:1.1rem 1.6rem 1.1rem 1.1rem}
+  .painel__foto{grid-row:1/4}
+  .painel__topo{padding-top:.4rem}
+  .painel h3{font-size:1.8rem}
+  .painel__acao{align-self:end;justify-self:start;width:auto}
+}
+
+/* diferenciais */
+.diferenciais{display:grid;gap:1rem}
+.dif{display:flex;gap:.9rem;align-items:flex-start;padding:1.05rem 1.1rem;border-radius:14px;background:var(--preto-2);border:1px solid rgba(255,255,255,.07)}
+.dif__icone{display:grid;place-items:center;flex:none;width:2.6rem;height:2.6rem;border-radius:12px;background:rgba(215,25,32,.16);color:var(--vermelho-claro)}
+.dif h3{font-size:1.07rem}
+.dif p{margin-top:.25rem;font-size:.94rem;line-height:1.45;color:var(--sobre-escuro)}
+.secao__acao{margin-top:1.8rem}
+.so-largo{display:none!important}
+@media (min-width:560px){.diferenciais{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){
+  .so-largo{display:inline-flex!important}
+  .so-cel{display:none!important}
+  .cabeca--acao{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}
+  .cabeca--acao .acao{flex:none}
+}
+@media (min-width:1000px){
+  .diferenciais{grid-template-columns:repeat(4,1fr)}
+  .dif{padding:1rem 1.05rem;gap:.8rem}
+  .dif__icone{width:2.4rem;height:2.4rem}
+  .dif h3{font-size:1.02rem}
+  .dif p{font-size:.92rem}
+}
+
+/* comparação */
+.compara{display:grid;gap:.9rem}
+.compara__cabeca{display:none}
+.par{display:grid;gap:.35rem;padding:1rem 1.1rem;border-radius:14px;background:var(--branco);box-shadow:0 1px 0 var(--linha)}
+.par__antes,.par__depois{display:flex;gap:.55rem;align-items:flex-start;line-height:1.4}
+.par__antes{color:var(--texto-2);font-size:.95rem}
+.par__antes .icone{color:#a3968c;width:1.05em;height:1.05em;margin-top:.12em}
+.par__depois{font-weight:700;font-size:1.02rem}
+.par__depois .icone{color:var(--vermelho);width:1.1em;height:1.1em;margin-top:.1em}
+.compara__fim{display:flex;flex-direction:column;gap:1.2rem;margin-top:1.2rem}
+.compara__evento{max-width:40rem;color:var(--texto-2)}
+@media (min-width:900px){
+  .compara__fim{flex-direction:row;align-items:center;justify-content:space-between;gap:2rem}
+  .compara__fim .acao{flex:none}
+  .compara{gap:0;border-radius:var(--raio);overflow:hidden;background:var(--branco);box-shadow:0 1px 0 var(--linha),0 18px 40px -30px rgba(60,30,15,.45)}
+  .compara__cabeca,.par{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;padding:.7rem 1.6rem;border-radius:0;box-shadow:none}
+  .compara__cabeca{padding-block:1.1rem .8rem;font-weight:800;font-size:1.2rem}
+  .compara__cabeca span:last-child{color:var(--vermelho)}
+  .par{border-top:1px solid var(--linha)}
+  .par__antes{font-size:.98rem}
+  .par__depois{font-size:1rem}
+}
+
+/* avaliações */
+.avaliacoes{display:grid;gap:1rem}
+.google{display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:1.4rem;border-radius:var(--raio);background:var(--preto);color:var(--branco)}
+.google__nota{display:flex;align-items:baseline;gap:.6rem;font-size:3.2rem;font-weight:850;line-height:1}
+.google__nota .estrelas{font-size:1.2rem}
+.google p{color:var(--sobre-escuro)}
+.google a{margin-top:.5rem;font-weight:700;color:var(--branco);text-underline-offset:.2em}
+.aval{display:flex;flex-direction:column;gap:.7rem;margin:0;padding:1.25rem;border:1px solid var(--linha);border-radius:var(--raio);background:var(--branco)}
+.aval blockquote{margin:0;font-size:1.02rem;line-height:1.5}
+.aval figcaption{display:flex;align-items:center;gap:.65rem;margin-top:auto;font-weight:700;line-height:1.25}
+.aval figcaption small{display:block;font-weight:500;color:var(--texto-2);font-size:.85rem}
+.inicial{display:grid;place-items:center;flex:none;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--creme-2);color:var(--marrom);font-weight:800}
+@media (min-width:700px){.avaliacoes{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){
+  .avaliacoes{grid-template-columns:repeat(3,1fr)}
+  .aval{gap:.55rem;padding:1.05rem 1.15rem}
+  .aval blockquote{font-size:.98rem;line-height:1.45}
+  .google{padding:1.15rem 1.3rem}
+  .google__nota{font-size:2.8rem}
+}
+
+/* vídeos */
+.videos{display:grid;gap:1rem}
+.video{display:flex;flex-direction:column;overflow:hidden;border-radius:var(--raio);background:var(--branco);box-shadow:0 1px 0 var(--linha)}
+.video__play{position:relative;display:flex;align-items:flex-end;min-height:9.5rem;padding:1rem 1.1rem;border:0;background:linear-gradient(150deg,var(--preto-3),var(--preto) 70%);color:var(--branco);font:inherit;text-align:left;cursor:pointer}
+.video__play::after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:radial-gradient(closest-side,rgba(215,25,32,.5),transparent)}
+.video__botao{position:absolute;right:1.1rem;top:1.1rem;z-index:1;display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--vermelho);box-shadow:0 8px 20px -8px rgba(215,25,32,.9)}
+.video__botao .icone{width:1.3rem;height:1.3rem;margin-left:3px}
+.video__cliente{position:relative;z-index:1;font-size:1.3rem;font-weight:800;line-height:1.15}
+.video__cliente small{display:block;margin-top:.2rem;font-size:.85rem;font-weight:600;color:var(--sobre-escuro)}
+.video__play:hover .video__botao{background:var(--vermelho-2)}
+.video p{padding:1rem 1.1rem 1.15rem;color:var(--texto-2);font-size:.98rem}
+.videos__nota{margin-top:1rem;font-size:.88rem;color:var(--texto-2)}
+@media (min-width:800px){.videos{grid-template-columns:repeat(3,1fr)}}
+
+/* como funciona */
+.passos{display:grid;gap:1rem;counter-reset:passo}
+.passo{position:relative;padding:1.2rem 1.2rem 1.25rem;border-radius:var(--raio);background:var(--preto-2);border:1px solid rgba(255,255,255,.07)}
+.passo::before{counter-increment:passo;content:counter(passo);display:grid;place-items:center;width:2.3rem;height:2.3rem;margin-bottom:.8rem;border-radius:50%;background:var(--vermelho);font-weight:850}
+.passo p{margin-top:.35rem;color:var(--sobre-escuro);font-size:.97rem;line-height:1.45}
+@media (min-width:640px){.passos{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.passos{grid-template-columns:repeat(4,1fr)}}
+
+/* dúvidas */
+.duvidas{display:grid;gap:.7rem}
+.duvidas details{border:1px solid var(--linha);border-radius:14px;background:var(--branco)}
+.duvidas summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.1rem;font-weight:750;line-height:1.3;cursor:pointer;list-style:none}
+.duvidas summary::-webkit-details-marker{display:none}
+.duvidas summary::after{content:"+";flex:none;display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--creme);color:var(--vermelho);font-size:1.25rem;font-weight:700;line-height:1}
+.duvidas details[open] summary::after{content:"−"}
+.duvidas details p{padding:0 1.1rem 1.05rem;color:var(--texto-2)}
+.duvidas__colunas{display:grid;gap:.7rem}
+@media (min-width:900px){.duvidas__colunas{grid-template-columns:1fr 1fr;align-items:start}}
+
+/* chamada final */
+.final{background:var(--vermelho);color:var(--branco);text-align:center}
+.final h2{max-width:30ch;margin-inline:auto}
+.final .intro{margin-inline:auto;color:#ffe3e3}
+.final__acoes{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin-top:1.6rem}
+.final__modos{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
+.final__modos .acao{min-height:2.8rem;padding:.55rem 1.1rem;font-size:.95rem}
+.final__dados{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.4rem;margin-top:1.4rem;font-weight:650}
+.final__dados .estrelas{color:#ffd54f}
+
+/* rodapé */
+.rodape{padding-block:3rem 6rem;background:var(--preto);color:var(--sobre-escuro);font-size:.95rem}
+.rodape__grade{display:grid;gap:1.8rem}
+.rodape img{height:52px;width:auto}
+.rodape h2{margin-bottom:.6rem;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--branco)}
+.rodape p,.rodape li{line-height:1.6}
+.rodape a{color:var(--branco);text-underline-offset:.2em}
+.rodape__base{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;margin-top:2.2rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;color:var(--sobre-escuro-2)}
+.rodape__links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+.rodape__links button{padding:0;border:0;background:none;color:var(--sobre-escuro);font:inherit;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+@media (min-width:800px){.rodape__grade{grid-template-columns:1.3fr 1fr 1fr}}
+
+/* botão flutuante */
+.flutuante{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:40;display:grid;place-items:center;width:3.6rem;height:3.6rem;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 10px 25px -8px rgba(0,0,0,.45);transition:opacity .2s,transform .2s,bottom .2s}
+.flutuante .icone{width:1.9rem;height:1.9rem}
+.flutuante.oculto{opacity:0;transform:scale(.6);pointer-events:none}
+body.com-aviso .flutuante{bottom:calc(var(--aviso-h,0px) + 1rem)}
+
+/* aviso de cookies */
+.aviso{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:.85rem 1.25rem calc(.85rem + env(safe-area-inset-bottom));background:var(--branco);color:var(--texto);box-shadow:0 -10px 30px -15px rgba(0,0,0,.35);font-size:.9rem;line-height:1.4}
+.aviso[hidden]{display:none}
+.aviso__caixa{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;width:min(100%,74rem);margin-inline:auto}
+.aviso p{flex:1 1 20rem}
+.aviso button{font:inherit}
+.aviso__botoes{display:flex;gap:.5rem}
+.aviso__botoes button{min-height:2.5rem;padding:.45rem 1.1rem;border-radius:999px;border:1.5px solid var(--texto);background:none;font-weight:700;cursor:pointer}
+.aviso__botoes button.sim{background:var(--texto);color:var(--branco)}
+.aviso .link{padding:0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer}
+
+/* janelas */
+dialog{width:min(100% - 2rem,42rem);max-height:min(88vh,48rem);padding:0;border:0;border-radius:var(--raio);box-shadow:0 30px 80px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(14,10,9,.72)}
+.janela{padding:1.4rem 1.5rem 1.6rem}
+.janela h2{font-size:1.5rem;padding-right:2.5rem}
+.janela h3{margin-top:1.1rem;font-size:1.05rem}
+.janela p,.janela li{margin-top:.45rem;font-size:.96rem;color:var(--texto-2)}
+.janela ul{padding-left:1.1rem;list-style:disc}
+.fechar{position:absolute;right:.8rem;top:.8rem;display:grid;place-items:center;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:var(--creme);font-size:1.4rem;line-height:1;cursor:pointer}
+.janela--video{display:flex;flex-direction:column;align-items:center;padding:3.2rem 1rem 1rem;background:var(--preto)}
+dialog.d-video{width:min(100% - 1.5rem,26rem);background:var(--preto)}
+.janela--video iframe{width:100%;height:min(74vh,40rem);border:0;border-radius:10px;background:#fff}
+.janela--video .fechar{background:#fff}
+
+@media (min-width:900px){
+  .secao{padding-block:clamp(2.75rem,8vh,5.5rem)}
+  .cabeca{margin-bottom:clamp(1.5rem,4vh,2.4rem)}
+}
+@media (min-width:900px) and (max-height:700px){
+  .secao{padding-block:2.4rem}
+  h2{font-size:2.25rem}
+  .intro{margin-top:.55rem;font-size:1.02rem}
+  .cabeca{margin-bottom:1.3rem}
+  .modo__lista{gap:.3rem}
+  .modelo{padding:.8rem}
+  .modelo__corpo > p{font-size:.93rem}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.7 7.7-5.5 5.6a1 1 0 0 1-1.4 0l-2.5-2.5a1 1 0 1 1 1.4-1.4l1.8 1.8 4.8-4.9a1 1 0 0 1 1.4 1.4Z"/></symbol>
+  <symbol id="i-nao" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm3.5 12.1a1 1 0 0 1-1.4 1.4L12 13.4l-2.1 2.1a1 1 0 0 1-1.4-1.4l2.1-2.1-2.1-2.1a1 1 0 0 1 1.4-1.4l2.1 2.1 2.1-2.1a1 1 0 0 1 1.4 1.4L13.4 12Z"/></symbol>
+  <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5c0 5.3 6.4 11.6 6.7 11.9a1.1 1.1 0 0 0 1.6 0c.3-.3 6.7-6.6 6.7-11.9A7.5 7.5 0 0 0 12 2Zm0 10.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.86l11.9-7.2a1 1 0 0 0 0-1.72L8.5 3.94A1 1 0 0 0 7 4.8Z"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-troca" viewBox="0 0 24 24"><path d="M4 9h13l-3.5-3.5M20 15H7l3.5 3.5"/></symbol>
+  <symbol id="i-caixa" viewBox="0 0 24 24"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
+  <symbol id="i-chave" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-mao" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V12m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.6-2.2L4.5 15.6a1.6 1.6 0 0 1 2.4-2.1L8 14.6"/></symbol>
+  <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11Z"/><path d="M9.5 15a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="i-xicara" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M7 3.5c0 1 1 1.5 1 2.5M11 3.5c0 1 1 1.5 1 2.5"/></symbol>
+  <symbol id="i-igual" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 10h8M8 14h8"/></symbol>
+</svg>
+
+<section class="abertura" id="topo">
+  <header class="topo wrap">
+    <a class="topo__marca" href="#topo" aria-label="Máquinas Café, início da página"><img src="img/logo-branco.svg" alt="Máquinas Café, locação de máquinas de café" width="146" height="58"></a>
+    <a class="acao topo__acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="topo" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento</a>
+  </header>
+  <div class="abertura__grade wrap">
+    <div class="abertura__texto">
+      <p class="local"><svg class="icone" aria-hidden="true"><use href="#i-local"/></svg><span><span class="local__em">Atendimento em </span>São Paulo e Grande São Paulo</span></p>
+      <h1>Locação de máquinas de café para <em>empresas e eventos</em></h1>
+      <p class="abertura__sub">Ofereça café e bebidas quentes de qualidade a colaboradores, clientes e convidados, com equipamentos modernos e suporte técnico especializado.</p>
+      <ul class="vantagens">
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Atendimento técnico em 24 horas</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Máquina backup disponível</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Fornecimento de insumos</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Com ou sem ligação hidráulica</li>
+      </ul>
+      <a class="acao" id="acao-abertura" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="abertura" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar orçamento pelo WhatsApp</a>
+      <p class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><strong>Nota 5,0</strong> no Google</span></p>
+    </div>
+    <picture class="abertura__foto">
+      <source media="(min-width: 900px)" srcset="img/abertura-900.webp 899w, img/abertura-600.webp 600w" sizes="50vw">
+      <img src="img/abertura-cel-600.webp" srcset="img/abertura-cel-600.webp 600w, img/abertura-cel-900.webp 900w" sizes="100vw" alt="Os quatro modelos de máquina de café lado a lado sobre um balcão de madeira, do compacto ao de café em grãos" width="600" height="420" fetchpriority="high">
+    </picture>
+  </div>
+</section>
+
+<main>
+  <section class="secao secao--creme" id="modalidades" aria-labelledby="t-modalidades">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Duas formas de locação</span>
+        <h2 id="t-modalidades">A máquina de café ideal para cada necessidade</h2>
+      </div>
+      <div class="modalidades">
+        <article class="modo modo--empresa">
+          <div class="modo__foto">
+            <img src="img/empresa-500.webp" srcset="img/empresa-500.webp 500w, img/empresa-800.webp 800w" sizes="(min-width: 900px) 20vw, 100vw" alt="Máquina de café Rubi instalada sobre uma mesa de madeira, ao lado de um jardim vertical" width="500" height="667" loading="lazy" style="object-position:50% 45%">
+            <span class="modo__tag">Para empresas</span>
+          </div>
+          <div class="modo__corpo">
+            <h3>Locação de máquinas de café para empresas</h3>
+            <p>Bebidas preparadas na hora para a equipe e os clientes, na medida do consumo da empresa.</p>
+            <ul class="modo__lista">
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Diferentes modelos de equipamento</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Operação e abastecimento fáceis</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Insumos e suporte técnico</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Mais controle do consumo</li>
+            </ul>
+            <p class="modo__extra">Também para padarias, lanchonetes, food trucks e bombonieres.</p>
+          </div>
+          <a class="acao acao--escura" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="modalidades" data-modalidade="empresa"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento para minha empresa</a>
+        </article>
+        <article class="modo modo--evento">
+          <div class="modo__foto">
+            <img src="img/evento-480.webp" srcset="img/evento-480.webp 480w, img/evento-720.webp 720w" sizes="(min-width: 900px) 20vw, 100vw" alt="Máquina de café Onix+ com o painel aceso sobre um balcão escuro, ao lado de um suporte de copos" width="480" height="853" loading="lazy" style="object-position:50% 40%">
+            <span class="modo__tag">Para eventos</span>
+          </div>
+          <div class="modo__corpo">
+            <h3>Locação de máquinas de café para eventos</h3>
+            <p>Café e bebidas quentes preparados na hora, na medida do público e da estrutura do evento.</p>
+            <p class="modo__rotulo">Soluções para:</p>
+            <ul class="modo__lista">
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Feiras e exposições</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Congressos e convenções</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Eventos corporativos</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Workshops e treinamentos</li>
+              <li><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Confraternizações</li>
+            </ul>
+          </div>
+          <a class="acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="modalidades" data-modalidade="evento"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento para meu evento</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="maquinas" aria-labelledby="t-maquinas">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Modelos</span>
+        <h2 id="t-maquinas">Conheça nossas máquinas de café</h2>
+        <p class="intro">Do modelo compacto ao de café em grãos, para o consumo e o espaço do seu negócio.</p>
+      </div>
+      <div class="vitrine">
+        <div class="vitrine__lado">
+          <div class="abas" role="tablist" aria-label="Modelos de máquina">
+            <button type="button" role="tab" id="aba-rubi" aria-controls="painel-rubi" aria-selected="true">Rubi<small>Pequena · café solúvel</small></button>
+            <button type="button" role="tab" id="aba-onix" aria-controls="painel-onix" aria-selected="false" tabindex="-1">Onix+<small>Média · café solúvel</small></button>
+            <button type="button" role="tab" id="aba-jade" aria-controls="painel-jade" aria-selected="false" tabindex="-1">Jade+<small>Grande · café solúvel</small></button>
+            <button type="button" role="tab" id="aba-espresso" aria-controls="painel-espresso" aria-selected="false" tabindex="-1">Jade+ Espresso<small>Grande · café em grãos</small></button>
+          </div>
+          <p class="ajuda"><strong>Não sabe qual escolher?</strong> Nossa equipe ajuda você a encontrar a máquina mais adequada. <a class="link-wa" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="maquinas_ajuda" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Falar com um especialista</a></p>
+        </div>
+        <div class="paineis">
+          <article class="painel" role="tabpanel" id="painel-rubi" aria-labelledby="aba-rubi">
+            <div class="painel__foto"><img src="img/modelo-rubi.webp" alt="Máquina Rubi, preta e compacta, com quatro botões de bebida" width="520" height="693" loading="lazy" style="object-position:50% 60%"></div>
+            <div class="painel__topo">
+              <h3>Rubi</h3>
+              <p class="painel__tipo">Máquina pequena · café solúvel</p>
+              <p class="painel__texto">Compacta e prática, para ambientes que precisam otimizar espaço sem abrir mão da qualidade das bebidas.</p>
+            </div>
+            <ul class="painel__lista">
+              <li>Até 4 bebidas, como café longo, café curto, cappuccino e moccaccino</li>
+              <li>Botão de água quente</li>
+            </ul>
+            <a class="acao painel__acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="maquinas" data-modalidade="geral" data-modelo="Rubi"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento da Rubi</a>
+          </article>
+          <article class="painel" role="tabpanel" id="painel-onix" aria-labelledby="aba-onix">
+            <div class="painel__foto"><img src="img/modelo-onix.webp" alt="Máquina Onix+ com oito botões de bebida, sobre uma mesa de madeira" width="520" height="777" loading="lazy" style="object-position:50% 42%"></div>
+            <div class="painel__topo">
+              <h3>Onix+</h3>
+              <p class="painel__tipo">Máquina média · café solúvel</p>
+              <p class="painel__texto">Praticidade e variedade de bebidas para empresas e comércios com diferentes demandas de consumo.</p>
+            </div>
+            <ul class="painel__lista">
+              <li>Até 8 opções, como café forte, café suave, café com leite, leite, cappuccino e chocolate</li>
+              <li>Opção sem ligação hidráulica, com reservatório interno</li>
+              <li>Opção de pagamento por Pix ou moedeiro, para quem vende a dose</li>
+            </ul>
+            <a class="acao painel__acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="maquinas" data-modalidade="geral" data-modelo="Onix+"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento da Onix+</a>
+          </article>
+          <article class="painel" role="tabpanel" id="painel-jade" aria-labelledby="aba-jade">
+            <div class="painel__foto painel__foto--estudio"><img src="img/modelo-jade.webp" alt="Máquina Jade+ com painel de doze botões" width="290" height="500" loading="lazy"></div>
+            <div class="painel__topo">
+              <h3>Jade+</h3>
+              <p class="painel__tipo">Máquina grande · café solúvel</p>
+              <p class="painel__texto">Para operações que precisam de mais capacidade e agilidade no preparo das bebidas.</p>
+            </div>
+            <ul class="painel__lista">
+              <li>Até 12 opções de bebidas</li>
+              <li>6 recipientes de insumos e açúcar ajustável</li>
+              <li>Opção de pagamento por Pix ou moedeiro</li>
+            </ul>
+            <a class="acao painel__acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="maquinas" data-modalidade="geral" data-modelo="Jade+"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento da Jade+</a>
+          </article>
+          <article class="painel" role="tabpanel" id="painel-espresso" aria-labelledby="aba-espresso">
+            <div class="painel__foto painel__foto--estudio"><img src="img/modelo-jade-espresso.webp" alt="Máquina Jade+ Espresso com recipiente de café em grãos no alto" width="342" height="550" loading="lazy"></div>
+            <div class="painel__topo">
+              <h3>Jade+ Espresso</h3>
+              <p class="painel__tipo">Máquina grande · café em grãos</p>
+              <p class="painel__texto">Uma experiência diferenciada para quem valoriza o aroma e o sabor do café moído na hora.</p>
+            </div>
+            <ul class="painel__lista">
+              <li>Café em grãos, moído a cada dose</li>
+              <li>Até 12 opções, com bebidas solúveis como cappuccino e chocolate</li>
+            </ul>
+            <a class="acao painel__acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="maquinas" data-modalidade="geral" data-modelo="Jade+ Espresso"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Orçamento da Jade+ Espresso</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--escuro" id="diferenciais" aria-labelledby="t-diferenciais">
+    <div class="wrap">
+      <div class="cabeca cabeca--acao">
+        <div>
+          <span class="selo">Por que a Máquinas Café</span>
+          <h2 id="t-diferenciais">Muito mais do que uma máquina de café</h2>
+          <p class="intro">Equipamento de qualidade e uma estrutura de atendimento preparada para facilitar a sua operação.</p>
+        </div>
+        <a class="acao so-largo" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="diferenciais" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar orçamento personalizado</a>
+      </div>
+      <ul class="diferenciais">
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-relogio"/></svg></span><div><h3>Atendimento técnico em 24 horas</h3><p>Agilidade quando você precisar de suporte.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-troca"/></svg></span><div><h3>Máquina backup</h3><p>Equipamento de substituição disponível, conforme as condições comerciais.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-caixa"/></svg></span><div><h3>Fornecimento de insumos</h3><p>Os produtos para manter a máquina sempre abastecida.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-chave"/></svg></span><div><h3>Peças novas</h3><p>Mais confiança e qualidade no uso do equipamento.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-mao"/></svg></span><div><h3>Abastecimento fácil</h3><p>Máquinas práticas, que qualquer pessoa da equipe opera.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-gota"/></svg></span><div><h3>Com ou sem ligação hidráulica</h3><p>Opções que se adaptam à estrutura do seu espaço.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-xicara"/></svg></span><div><h3>Variedade de bebidas</h3><p>Café, cappuccino, chocolate quente e mais, conforme o modelo.</p></div></li>
+        <li class="dif"><span class="dif__icone"><svg class="icone-traco" aria-hidden="true"><use href="#i-igual"/></svg></span><div><h3>Bebidas padronizadas</h3><p>O mesmo sabor da primeira à última xícara do dia.</p></div></li>
+      </ul>
+      <div class="secao__acao so-cel">
+        <a class="acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="diferenciais" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar orçamento personalizado</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--creme" id="praticidade" aria-labelledby="t-praticidade">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Economia e praticidade</span>
+        <h2 id="t-praticidade">Mais qualidade no café. Menos complicação no dia a dia.</h2>
+        <p class="intro">O preparo tradicional gera desperdício, toma tempo da equipe e dificulta o controle dos custos.</p>
+      </div>
+      <div class="compara">
+        <div class="compara__cabeca" aria-hidden="true"><span>Do jeito de sempre</span><span>Com a máquina da Máquinas Café</span></div>
+        <div class="par"><p class="par__antes"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>O café da garrafa térmica esfria e perde o sabor.</p><p class="par__depois"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Cada bebida é preparada na hora, dose a dose.</p></div>
+        <div class="par"><p class="par__antes"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>No fim do dia, o que sobrou na garrafa vai para a pia.</p><p class="par__depois"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Sai só o que foi pedido, o que ajuda a reduzir o desperdício.</p></div>
+        <div class="par"><p class="par__antes"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Alguém precisa lembrar de comprar pó, filtro, açúcar e copos.</p><p class="par__depois"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Os insumos são fornecidos por nós.</p></div>
+        <div class="par"><p class="par__antes"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Cada pessoa prepara de um jeito, e o sabor muda todo dia.</p><p class="par__depois"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Sabor padronizado e mais controle do consumo.</p></div>
+        <div class="par"><p class="par__antes"><svg class="icone" aria-hidden="true"><use href="#i-nao"/></svg>Quando o equipamento é seu, o conserto também é.</p><p class="par__depois"><svg class="icone" aria-hidden="true"><use href="#i-ok"/></svg>Técnico em 24 horas e máquina backup, conforme o contrato.</p></div>
+      </div>
+      <div class="compara__fim">
+        <p class="compara__evento">Em eventos, a máquina agiliza e organiza o café dos convidados.</p>
+        <a class="acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="praticidade" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Receber uma proposta personalizada</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="avaliacoes" aria-labelledby="t-avaliacoes">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Avaliações</span>
+        <h2 id="t-avaliacoes">Quem conhece a Máquinas Café recomenda</h2>
+        <p class="intro">Qualidade nos equipamentos, nas bebidas e no atendimento.</p>
+      </div>
+      <div class="avaliacoes">
+        <div class="google">
+          <p class="google__nota">5,0 <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></p>
+          <p>Nota da Máquinas Café no Google</p>
+          <a href="https://share.google/vDqxvcKylzTsAWPU7" target="_blank" rel="noopener" data-saida="google">Ver as avaliações no Google</a>
+        </div>
+        <figure class="aval">
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <blockquote>“O atendimento comercial feito pela vendedora Kátia é excelente. Ela escuta e estuda nossas necessidades (...)”</blockquote>
+          <figcaption><span class="inicial" aria-hidden="true">A</span><span>Amauri Wilson Araujo<small>Avaliação no Google</small></span></figcaption>
+        </figure>
+        <figure class="aval">
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <blockquote>“Ótimos produtos, (...) o melhor chocolate e cappuccino que tomei e muitos atenciosos no dia da degustação.”</blockquote>
+          <figcaption><span class="inicial" aria-hidden="true">L</span><span>Lave &amp; Pegue Pananby<small>Avaliação no Google</small></span></figcaption>
+        </figure>
+        <figure class="aval">
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <blockquote>“Equipamento de 1a linha, ótimo suporte e atendimento.”</blockquote>
+          <figcaption><span class="inicial" aria-hidden="true">G</span><span>Guilherme Colucci<small>Avaliação no Google</small></span></figcaption>
+        </figure>
+        <figure class="aval">
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <blockquote>“Ótima experiência com as máquinas, assistência técnica e atendimento da vendedora Katia.”</blockquote>
+          <figcaption><span class="inicial" aria-hidden="true">M</span><span>Mayara Cristina<small>Avaliação no Google</small></span></figcaption>
+        </figure>
+        <figure class="aval">
+          <span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span>
+          <blockquote>“Atendimento incrível. Máquina maravilhosa recomendo”</blockquote>
+          <figcaption><span class="inicial" aria-hidden="true">M</span><span>Marciano Rodrigues<small>Avaliação no Google</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao secao--creme" id="clientes" aria-labelledby="t-clientes">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Clientes</span>
+        <h2 id="t-clientes">Veja a máquina no dia a dia de quem já usa</h2>
+        <p class="intro">Clientes contam, em vídeo, como o café passou a fazer parte do atendimento.</p>
+      </div>
+      <div class="videos">
+        <article class="video">
+          <button class="video__play" type="button" data-video="DgLG_GERZ_T" data-cliente="Cibella Noivas">
+            <span class="video__botao"><svg class="icone" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="video__cliente">Cibella Noivas<small>Loja de vestidos de noiva</small></span>
+            <span class="sr">Assistir ao vídeo</span>
+          </button>
+          <p>As clientes são recebidas com um cappuccino, do início ao fim do atendimento.</p>
+        </article>
+        <article class="video">
+          <button class="video__play" type="button" data-video="Df7xqgtNWEN" data-cliente="Mix Conceito">
+            <span class="video__botao"><svg class="icone" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="video__cliente">Mix Conceito<small>Loja</small></span>
+            <span class="sr">Assistir ao vídeo</span>
+          </button>
+          <p>A Andressa conta como a máquina de café acrescentou na experiência dos clientes da loja.</p>
+        </article>
+        <article class="video">
+          <button class="video__play" type="button" data-video="Dfpi5DxMmf_" data-cliente="Clínica Imoc">
+            <span class="video__botao"><svg class="icone" aria-hidden="true"><use href="#i-play"/></svg></span>
+            <span class="video__cliente">Clínica Imoc<small>Clínica</small></span>
+            <span class="sr">Assistir ao vídeo</span>
+          </button>
+          <p>A Onix+ deixa a espera dos pacientes mais prática e acolhedora.</p>
+        </article>
+      </div>
+      <p class="videos__nota">Os vídeos abrem pelo Instagram, só quando você clica para assistir.</p>
+    </div>
+  </section>
+
+  <section class="secao secao--escuro" id="como-funciona" aria-labelledby="t-como">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Como funciona</span>
+        <h2 id="t-como">Alugar uma máquina de café é simples</h2>
+        <p class="intro">Nossa equipe ajuda você a encontrar a solução ideal.</p>
+      </div>
+      <ol class="passos" style="margin:0;padding:0;list-style:none">
+        <li class="passo"><h3>Entre em contato</h3><p>Fale com a nossa equipe pelo WhatsApp e conte se a máquina é para a sua empresa ou para um evento.</p></li>
+        <li class="passo"><h3>Encontre o equipamento ideal</h3><p>Receba orientação sobre os modelos, de acordo com o consumo e a estrutura do local.</p></li>
+        <li class="passo"><h3>Receba uma proposta personalizada</h3><p>Conheça as condições comerciais de acordo com a sua necessidade.</p></li>
+        <li class="passo"><h3>Aproveite a sua máquina</h3><p>Conte com fornecimento de insumos e suporte técnico, conforme as condições contratadas.</p></li>
+      </ol>
+      <div class="secao__acao">
+        <a class="acao" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="como_funciona" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar meu orçamento</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap">
+      <div class="cabeca">
+        <span class="selo">Dúvidas frequentes</span>
+        <h2 id="t-duvidas">Perguntas frequentes</h2>
+      </div>
+      <div class="duvidas__colunas">
+        <div class="duvidas">
+          <details><summary>Quanto custa alugar uma máquina de café?</summary><p>O investimento varia de acordo com o modelo de equipamento, a modalidade de locação e as necessidades da sua empresa ou do seu evento. Fale com a gente para receber uma proposta personalizada.</p></details>
+          <details><summary>Vocês alugam máquinas de café para empresas?</summary><p>Sim. Trabalhamos com diferentes modelos de máquina para empresas, escritórios e estabelecimentos comerciais.</p></details>
+          <details><summary>Vocês alugam máquinas de café para eventos?</summary><p>Sim. Atendemos feiras, congressos, convenções, eventos corporativos e outras ocasiões, conforme a disponibilidade.</p></details>
+          <details><summary>Qual máquina é ideal para a minha necessidade?</summary><p>Nossa equipe ajuda você a escolher, considerando o consumo, o espaço disponível e o tipo de uso.</p></details>
+          <details><summary>As máquinas precisam de ligação hidráulica?</summary><p>Temos opções com e sem ligação hidráulica, o que dá mais liberdade na hora de escolher o lugar da máquina.</p></details>
+        </div>
+        <div class="duvidas">
+          <details><summary>Vocês fornecem os insumos?</summary><p>Sim. Trabalhamos com o fornecimento de insumos para o abastecimento das máquinas.</p></details>
+          <details><summary>Como funciona o suporte técnico?</summary><p>Contamos com atendimento técnico em 24 horas e disponibilidade de máquina backup, conforme as condições comerciais.</p></details>
+          <details><summary>Quais regiões vocês atendem?</summary><p>Atendemos São Paulo e Grande São Paulo. Fale com a nossa equipe para confirmar o atendimento no seu endereço.</p></details>
+          <details><summary>Como faço para pedir um orçamento?</summary><p>É só tocar em um dos botões de WhatsApp desta página e conversar com a nossa equipe comercial.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao final" id="orcamento" aria-labelledby="t-final">
+    <div class="wrap">
+      <h2 id="t-final">Encontre a máquina de café ideal para sua empresa ou evento</h2>
+      <p class="intro">Converse com a nossa equipe, conheça os equipamentos e receba uma proposta personalizada.</p>
+      <div class="final__acoes">
+        <a class="acao acao--claro" id="acao-final" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="final" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg>Solicitar orçamento pelo WhatsApp</a>
+        <div class="final__modos">
+          <a class="acao acao--contorno" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="final" data-modalidade="empresa">É para minha empresa</a>
+          <a class="acao acao--contorno" href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="final" data-modalidade="evento">É para um evento</a>
+        </div>
+      </div>
+      <p class="final__dados"><span>Atendimento em São Paulo e Grande São Paulo</span><span><span class="estrelas" aria-hidden="true">★★★★★</span> Nota 5,0 no Google</span></p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="rodape__grade">
+      <div>
+        <img src="img/logo-branco.svg" alt="Máquinas Café" width="131" height="52" loading="lazy">
+        <p style="margin-top:1rem;max-width:22rem">Soluções em locação de máquinas de café para empresas e eventos.</p>
+      </div>
+      <div>
+        <h2>Endereço</h2>
+        <p>Rua Clodomiro Amazonas, 30<br>Vila Nova Conceição, São Paulo/SP<br>CEP 04537-001</p>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/5511921341945" target="_blank" rel="noopener" data-wa data-secao="rodape" data-modalidade="geral">(11) 92134-1945</a></li>
+          <li>E-mail: <a href="mailto:contato@maquinascafe.com.br" data-saida="email">contato@maquinascafe.com.br</a></li>
+          <li>Instagram: <a href="https://www.instagram.com/maquinas.cafe" target="_blank" rel="noopener" data-saida="instagram">@maquinas.cafe</a></li>
+          <li><a href="https://share.google/vDqxvcKylzTsAWPU7" target="_blank" rel="noopener" data-saida="google">Avaliações no Google</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape__base">
+      <p>© 2026 Máquinas Café · Global Quality Foods Ltda · CNPJ 02.387.361/0001-68. Todos os direitos reservados.</p>
+      <p class="rodape__links"><button type="button" data-abre="termos">Termos de uso</button><button type="button" data-abre="privacidade">Política de privacidade</button><button type="button" data-abre="cookies">Política de cookies</button><button type="button" data-preferencias>Preferências de cookies</button></p>
+    </div>
+  </div>
+</footer>
+
+<a class="flutuante oculto" id="flutuante" href="https://wa.me/5511921341945" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" data-wa data-secao="flutuante" data-modalidade="geral"><svg class="icone" aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<div class="aviso" id="aviso" role="region" aria-label="Aviso de cookies" hidden>
+  <div class="aviso__caixa">
+    <p>Usamos cookies para medir as visitas e o resultado dos anúncios. Saiba mais na <button type="button" class="link" data-abre="cookies">política de cookies</button>.</p>
+    <div class="aviso__botoes"><button type="button" data-cookies="recusado">Recusar</button><button type="button" class="sim" data-cookies="aceito">Aceitar</button></div>
+  </div>
+</div>
+
+<dialog id="d-termos" aria-labelledby="h-termos"><div class="janela">
+  <button class="fechar" type="button" aria-label="Fechar" data-fecha>×</button>
+  <h2 id="h-termos">Termos de uso</h2>
+  <p>Esta página apresenta os serviços de locação de máquinas de café da Máquinas Café, marca da Global Quality Foods Ltda, CNPJ 02.387.361/0001-68.</p>
+  <h3>Informações da página</h3>
+  <p>As informações sobre modelos, bebidas e serviços são gerais. Valores, prazos, disponibilidade e condições de cada locação constam da proposta comercial enviada pela nossa equipe.</p>
+  <h3>Contato pelo WhatsApp</h3>
+  <p>Os botões desta página abrem uma conversa no WhatsApp, serviço da Meta, que tem termos e política de privacidade próprios.</p>
+  <h3>Conteúdo</h3>
+  <p>Textos, imagens e marcas desta página pertencem aos seus titulares e não podem ser copiados sem autorização. A configuração de bebidas de cada máquina pode variar.</p>
+  <h3>Dúvidas</h3>
+  <p>Fale com a gente pelo e-mail contato@maquinascafe.com.br.</p>
+</div></dialog>
+
+<dialog id="d-privacidade" aria-labelledby="h-privacidade"><div class="janela">
+  <button class="fechar" type="button" aria-label="Fechar" data-fecha>×</button>
+  <h2 id="h-privacidade">Política de privacidade</h2>
+  <p>Esta política explica como a Global Quality Foods Ltda (Máquinas Café), CNPJ 02.387.361/0001-68, trata dados pessoais nesta página, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+  <h3>Quais dados</h3>
+  <ul>
+    <li>Esta página não tem formulário.</li>
+    <li>Com o seu aceite, cookies registram dados de navegação: páginas vistas, cliques nos botões, origem da visita (como campanha e anúncio) e tipo de aparelho.</li>
+    <li>Quando você fala com a gente pelo WhatsApp, recebemos o nome e o número do seu perfil e o que você escrever.</li>
+  </ul>
+  <h3>Para que usamos</h3>
+  <ul>
+    <li>Responder ao seu pedido de orçamento e prestar o serviço contratado.</li>
+    <li>Medir o desempenho da página e dos anúncios.</li>
+  </ul>
+  <h3>Bases legais</h3>
+  <p>Procedimentos preliminares ao contrato, para o atendimento (art. 7º, V), e consentimento, para os cookies de medição e publicidade (art. 7º, I).</p>
+  <h3>Com quem compartilhamos</h3>
+  <p>Com o Google (Tag Manager, Analytics e Google Ads), na medição, e com a Meta, pelo uso do WhatsApp. Não vendemos dados pessoais.</p>
+  <h3>Por quanto tempo</h3>
+  <p>Pelo tempo necessário ao atendimento e ao cumprimento de obrigações legais. Os cookies seguem a política de cookies.</p>
+  <h3>Seus direitos</h3>
+  <p>Você pode confirmar se tratamos seus dados, acessar, corrigir, pedir a eliminação, revogar o consentimento e exercer os demais direitos do art. 18 da LGPD pelo e-mail contato@maquinascafe.com.br.</p>
+  <p>Última atualização: novembro de 2026.</p>
+</div></dialog>
+
+<dialog id="d-cookies" aria-labelledby="h-cookies"><div class="janela">
+  <button class="fechar" type="button" aria-label="Fechar" data-fecha>×</button>
+  <h2 id="h-cookies">Política de cookies</h2>
+  <p>Cookies são pequenos arquivos guardados no seu navegador.</p>
+  <h3>Necessários</h3>
+  <p>Guardamos no seu navegador a sua escolha sobre cookies e a origem da visita durante a sessão. Isso não identifica você.</p>
+  <h3>Medição e publicidade</h3>
+  <p>Só com o seu aceite: Google Analytics e Google Ads, para contar visitas, cliques no WhatsApp e o resultado dos anúncios.</p>
+  <h3>Vídeos</h3>
+  <p>Os vídeos de clientes vêm do Instagram e só carregam quando você clica para assistir. A partir daí, valem as regras do Instagram.</p>
+  <h3>Como mudar a escolha</h3>
+  <p>Use o botão "Preferências de cookies", no rodapé, ou apague os cookies nas configurações do navegador.</p>
+</div></dialog>
+
+<dialog id="d-video" class="d-video" aria-label="Vídeo do cliente"><div class="janela janela--video">
+  <button class="fechar" type="button" aria-label="Fechar o vídeo" data-fecha>×</button>
+  <div id="video-lugar"></div>
+</div></dialog>
+
+<script>
+(function () {
+  var NUMERO = '5511921341945';
+  var MENSAGENS = {
+    geral: 'Olá! Gostaria de saber mais sobre a locação de máquinas de café.',
+    empresa: 'Olá! Gostaria de receber um orçamento para locação de máquina de café para minha empresa.',
+    evento: 'Olá! Gostaria de receber um orçamento para locação de máquina de café para um evento.'
+  };
+  function textoDo(el) {
+    var t = MENSAGENS[el.dataset.modalidade] || MENSAGENS.geral;
+    if (el.dataset.modelo) t = 'Olá! Gostaria de receber um orçamento para locação da máquina ' + el.dataset.modelo + '.';
+    return t;
+  }
+  document.querySelectorAll('[data-wa]').forEach(function (el) {
+    el.href = 'https://wa.me/' + NUMERO + '?text=' + encodeURIComponent(textoDo(el));
+  });
+
+  // Cada clique no WhatsApp vai para o dataLayer com a seção, a modalidade e a origem da visita.
+  document.addEventListener('click', function (ev) {
+    var el = ev.target.closest('[data-wa]');
+    if (el) {
+      dataLayer.push(Object.assign({
+        event: 'clique_whatsapp',
+        secao: el.dataset.secao || '',
+        modalidade: el.dataset.modalidade || 'geral',
+        modelo: el.dataset.modelo || '',
+        texto_botao: (el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 60),
+        pagina: 'lp_maquinas_cafe_v1'
+      }, window.mcOrigem || {}));
+      return;
+    }
+    var saida = ev.target.closest('[data-saida]');
+    if (saida) dataLayer.push({ event: 'clique_saida', destino: saida.dataset.saida });
+  });
+
+  // Vitrine de modelos: abas acessíveis por teclado; o painel escondido fica inerte.
+  var abas = [].slice.call(document.querySelectorAll('.abas [role="tab"]'));
+  function selecionar(aba, foco, registrar) {
+    abas.forEach(function (a) {
+      var sel = a === aba, p = document.getElementById(a.getAttribute('aria-controls'));
+      a.setAttribute('aria-selected', sel ? 'true' : 'false');
+      a.tabIndex = sel ? 0 : -1;
+      p.classList.toggle('inativo', !sel);
+      if (sel) p.removeAttribute('inert'); else p.setAttribute('inert', '');
+    });
+    if (foco) aba.focus();
+    if (registrar) dataLayer.push({ event: 'ver_modelo', modelo: aba.firstChild.textContent.trim() });
+  }
+  abas.forEach(function (a, i) {
+    a.addEventListener('click', function () { selecionar(a, false, true); });
+    a.addEventListener('keydown', function (ev) {
+      var d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[ev.key];
+      if (ev.key === 'Home') d = -i; if (ev.key === 'End') d = abas.length - 1 - i;
+      if (d === undefined) return;
+      ev.preventDefault();
+      selecionar(abas[(i + d + abas.length) % abas.length], true, true);
+    });
+  });
+  if (abas.length) selecionar(abas[0], false, false);
+
+  // Botão flutuante: some enquanto o botão da abertura ou a chamada final estão na tela.
+  var flut = document.getElementById('flutuante');
+  var visiveis = new Set();
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.isIntersecting ? visiveis.add(e.target) : visiveis.delete(e.target); });
+      flut.classList.toggle('oculto', visiveis.size > 0);
+    }, { threshold: 0 });
+    ['acao-abertura', 'acao-final'].forEach(function (id) { var n = document.getElementById(id); if (n) io.observe(n); });
+  } else { flut.classList.remove('oculto'); }
+
+  // Aviso de cookies.
+  var aviso = document.getElementById('aviso');
+  function escolhaSalva() { try { return localStorage.getItem('mc_cookies'); } catch (e) { return null; } }
+  function mostrarAviso(sim) {
+    aviso.hidden = !sim;
+    document.body.classList.toggle('com-aviso', sim);
+    if (sim) document.body.style.setProperty('--aviso-h', aviso.offsetHeight + 'px');
+  }
+  function escolher(v) {
+    try { localStorage.setItem('mc_cookies', v); } catch (e) {}
+    var g = v === 'aceito' ? 'granted' : 'denied';
+    gtag('consent', 'update', { ad_storage: g, ad_user_data: g, ad_personalization: g, analytics_storage: g });
+    dataLayer.push({ event: 'cookies_' + v });
+    mostrarAviso(false);
+  }
+  if (!escolhaSalva()) mostrarAviso(true);
+  aviso.addEventListener('click', function (ev) { var b = ev.target.closest('[data-cookies]'); if (b) escolher(b.dataset.cookies); });
+  document.querySelector('[data-preferencias]').addEventListener('click', function () { mostrarAviso(true); });
+  window.addEventListener('resize', function () { if (!aviso.hidden) document.body.style.setProperty('--aviso-h', aviso.offsetHeight + 'px'); });
+
+  // Janelas (termos, políticas e vídeos).
+  function abrir(d) { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); }
+  function fechar(d) { if (d.close) d.close(); else d.removeAttribute('open'); }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest('[data-abre]');
+    if (a) { abrir(document.getElementById('d-' + a.dataset.abre)); return; }
+    var f = ev.target.closest('[data-fecha]');
+    if (f) { fechar(f.closest('dialog')); return; }
+    if (ev.target.tagName === 'DIALOG') fechar(ev.target);
+  });
+  var dVideo = document.getElementById('d-video'), lugar = document.getElementById('video-lugar');
+  document.querySelectorAll('[data-video]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      lugar.innerHTML = '';
+      var f = document.createElement('iframe');
+      f.src = 'https://www.instagram.com/reel/' + b.dataset.video + '/embed/';
+      f.title = 'Vídeo de ' + b.dataset.cliente + ' no Instagram';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture';
+      f.loading = 'lazy';
+      lugar.appendChild(f);
+      abrir(dVideo);
+      dataLayer.push({ event: 'video_cliente', cliente: b.dataset.cliente });
+    });
+  });
+  dVideo.addEventListener('close', function () { lugar.innerHTML = ''; });
+})();
+</script>
+</body>
+</html>
